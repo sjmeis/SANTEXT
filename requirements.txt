@@ -1,0 +1,13 @@
+numpy
+tqdm
+scipy
+scikit-learn
+spacy
+transformers
+datasets
+tabulate
+click
+typer
+pytextspan
+presidio-analyzer
+presidio-anonymizer
